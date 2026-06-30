@@ -23,12 +23,33 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
 </head>
 
 <body>
+    <div id="preloader">
+
+    <div class="loader-content">
+
+        <h1>L.A.W.M.</h1>
+
+        <h2>Janitha Chathuranga Dissanayake</h2>
+
+        <div class="loader"></div>
+
+        <p>Loading Portfolio...</p>
+
+    </div>
+
+</div>
+
+<div id="vanta-bg"></div>
 
    <header>
     <nav>
-        <h2>Janitha Chathuranga Dissanayake </h2>
+        <h2>Janitha Chathuranga Dissanayake</h2>
 
-        <ul>
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+
+        <ul id="navMenu">
             <li><a href="#home">Home</a></li>
             <li><a href="#about">About</a></li>
             <li><a href="#skills">Skills</a></li>
@@ -44,14 +65,15 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
 
     <div class="hero">
 
-        <div class="hero-text">
+        <div class="hero-text reveal-left">
 
             <h3>Hello, I'm</h3>
 
             <h1>Janitha</h1>
 
-            <h2><span id="typing"></span></h2>
-
+            <h2 class="typing-text">
+    <span id="typing"></span>
+</h2>
             <p>
                 Computer Science undergraduate at NSBM Green University,
                 passionate about Full Stack Development, Artificial Intelligence,
@@ -78,49 +100,49 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
 
         </div>
 
-        <div class="hero-image">
-
+        <div class="hero-image reveal-right">
             <img src="images/profile.JPG" alt="Janitha">
-
         </div>
 
     </div>
 
 </section>
+
 <section id="stats">
 
     <div class="stats-container">
 
-        <div class="stat-card">
-            <h2>2+</h2>
+        <div class="stat-card reveal-up">
+            <h2><span class="counter" data-target="2">0</span>+</h2>
             <p>Academic Qualifications</p>
         </div>
 
-        <div class="stat-card">
-            <h2>1+</h2>
+        <div class="stat-card reveal-up">
+            <h2><span class="counter" data-target="1">0</span>+</h2>
             <p>Projects</p>
         </div>
 
-        <div class="stat-card">
-            <h2>20+</h2>
+        <div class="stat-card reveal-up">
+            <h2><span class="counter" data-target="20">0</span>+</h2>
             <p>Technical Skills</p>
         </div>
 
-        <div class="stat-card">
-            <h2>100%</h2>
+        <div class="stat-card reveal-up">
+            <h2><span class="counter" data-target="100">0</span>%</h2>
             <p>Passion for Learning</p>
         </div>
 
     </div>
 
 </section>
-<section id="about">
 
-    <h2 class="section-title">About Me</h2>
+<section id="about" class="reveal-up">
+
+    <h2 class="section-title reveal-up">About Me</h2>
 
     <div class="about-container">
 
-        <div class="about-text">
+        <div class="about-text reveal-up">
 
             <p>
                 Hello! I'm <strong>L.A.W.M. Janitha Chathuranga Dissanayake</strong>,
@@ -144,17 +166,17 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
 
     <div class="about-cards">
 
-        <div class="card">
+        <div class="card reveal-up">
             <h3>🎓 Degree</h3>
             <p>Computer Science Undergraduate<br>NSBM Green University</p>
         </div>
 
-        <div class="card">
+        <div class="card reveal-up">
             <h3>📚 Qualification</h3>
             <p>Higher Diploma in Business Management<br>Cardiff Metropolitan University (UK)</p>
         </div>
 
-        <div class="card">
+        <div class="card reveal-up">
             <h3>🎯 Career Goal</h3>
             <p>Become a Full Stack Software Engineer & AI Developer</p>
         </div>
@@ -163,13 +185,13 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
 
 </section>
 
-<section id="skills">
+<section id="skills" class="reveal-up">
 
-    <h2 class="section-title">My Skills</h2>
+    <h2 class="section-title reveal-up">My Skills</h2>
 
     <div class="skills-container">
 
-        <div class="skill-card">
+        <div class="skill-card reveal-up">
             <h3>💻 Frontend Development</h3>
 
             <ul>
@@ -182,21 +204,19 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
             </ul>
         </div>
 
-        <div class="skill-card">
+        <div class="skill-card reveal-up">
             <h3>⚙️ Backend Development</h3>
 
             <ul>
                 <li>Java</li>
-            <li>Flask</li>
-            <li>Python</li>
-
-                
+                <li>Flask</li>
+                <li>Python</li>
                 <li>Node.js (Basic)</li>
                 <li>REST APIs</li>
             </ul>
         </div>
 
-        <div class="skill-card">
+        <div class="skill-card reveal-up">
             <h3>🗄️ Database</h3>
 
             <ul>
@@ -208,7 +228,7 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
             </ul>
         </div>
 
-        <div class="skill-card">
+        <div class="skill-card reveal-up">
             <h3>📈 Digital Marketing</h3>
 
             <ul>
@@ -221,7 +241,7 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
             </ul>
         </div>
 
-        <div class="skill-card">
+        <div class="skill-card reveal-up">
             <h3>🎨 Design & Multimedia</h3>
 
             <ul>
@@ -235,7 +255,7 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
             </ul>
         </div>
 
-        <div class="skill-card">
+        <div class="skill-card reveal-up">
             <h3>🛠️ Tools & Technologies</h3>
 
             <ul>
@@ -251,100 +271,126 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
     </div>
 
 </section>
+
 <section id="certificates">
 
-    <h2 class="section-title">Learning Journey</h2>
+    <h2 class="section-title reveal-up">Learning Journey</h2>
 
     <div class="projects-container">
 
-        <div class="project-card">
+        <div class="project-card reveal-up">
 
-            <h3>📚 Currently Learning</h3>
+            <div class="project-content">
 
-            <p>
-                I am continuously improving my knowledge in Full Stack Development,
-                Python, Flask, Web Development, Digital Marketing, Git, and GitHub
-                by building real-world projects and practicing every day.
-            </p>
+                <h3>📚 Currently Learning</h3>
+
+                <p>
+                    I am continuously improving my knowledge in Full Stack Development,
+                    Python, Flask, Web Development, Digital Marketing, Git, and GitHub
+                    by building real-world projects and practicing every day.
+                </p>
+
+            </div>
 
         </div>
 
     </div>
 
 </section>
-<section id="projects">
 
-    <h2 class="section-title">Projects</h2>
+<section id="projects" class="reveal-up">
+
+    <h2 class="section-title reveal-up">Projects</h2>
 
     <div class="projects-container">
 
         <!-- Portfolio Project -->
-        <div class="project-card">
+        <div class="project-card reveal-up">
 
-            <h3>🌐 Personal Portfolio Website</h3>
+            <div class="project-content">
 
-            <p>
-                A modern, responsive portfolio website developed to showcase my
-                education, technical skills, projects, and contact information.
-            </p>
+                <h3>🌐 Personal Portfolio Website</h3>
 
-            <h4>Technologies</h4>
+                <p>
+                    A modern, responsive portfolio website developed to showcase my
+                    education, technical skills, projects, and contact information.
+                </p>
 
-            <p>
-                HTML5 • CSS3 • JavaScript • GitHub Pages
-            </p>
+                <h4>Technologies</h4>
 
-            <p><strong>Status:</strong> ✅ Completed</p>
+                <p>
+                    HTML5 • CSS3 • JavaScript • GitHub Pages
+                </p>
 
-            <a href="#">GitHub Repository</a>
+                <p><strong>Status:</strong> ✅ Completed</p>
+
+                <div class="project-buttons">
+                    <a href="#">💻 GitHub Repository</a>
+                </div>
+
+            </div>
 
         </div>
 
         <!-- To-Do App Project -->
-        <div class="project-card">
+        <div class="project-card reveal-up">
 
-            <h3>📝 Flask To-Do Management System</h3>
+            <div class="project-content">
 
-            <p>
-                A full-stack task management application currently under
-                development using Flask, Python, SQLAlchemy, HTML, CSS and
-                JavaScript.
-            </p>
+                <h3>📝 Flask To-Do Management System</h3>
 
-            <h4>Current Progress</h4>
+                <p>
+                    A full-stack task management application currently under
+                    development using Flask, Python, SQLAlchemy, HTML, CSS and
+                    JavaScript.
+                </p>
 
-            <ul>
-                <li>✅ Flask Project Setup</li>
-                <li>✅ Database Design</li>
-                <li>🚧 CRUD Operations</li>
-                <li>🚧 User Interface</li>
-                <li>🚧 Testing</li>
-                <li>🚧 Deployment</li>
-            </ul>
+                <h4>Current Progress</h4>
 
-            <h4>Technology Stack</h4>
+                <ul>
+                    <li>✅ Flask Project Setup</li>
+                    <li>✅ Database Design</li>
+                    <li>🚧 CRUD Operations</li>
+                    <li>🚧 User Interface</li>
+                    <li>🚧 Testing</li>
+                    <li>🚧 Deployment</li>
+                </ul>
 
-            <p>
-                Flask • Python • SQLAlchemy • HTML • CSS • JavaScript
-            </p>
+                <h4>Technology Stack</h4>
 
-            <p><strong>Status:</strong> 🚧 Currently Under Development</p>
+                <p>
+                    Flask • Python • SQLAlchemy • HTML • CSS • JavaScript
+                </p>
 
-            <a href="#">GitHub Repository</a>
-<a href="https://github.com/JanithaChathurangaDissanayake/portfolio" target="_blank">
-    GitHub Repository
-</a>
+                <p><strong>Status:</strong> 🚧 Currently Under Development</p>
 
-   
+                <div class="project-buttons">
+
+                    <a href="https://janithachathurangadissanayake.github.io/portfolio/" target="_blank">
+                        🌐 Live Demo
+                    </a>
+
+                    <a href="https://github.com/JanithaChathurangaDissanayake/portfolio" target="_blank">
+                        💻 Source Code
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
 
 </section>
-<section id="education">
 
-    <h2 class="section-title">Education</h2>
+<section id="education" class="reveal-up">
+
+    <h2 class="section-title reveal-up">Education</h2>
 
     <div class="education-container">
 
-        <div class="education-card">
+        <div class="education-card reveal-up">
 
             <h3>🎓 BSc (Hons) Computer Science</h3>
 
@@ -358,7 +404,7 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
 
         </div>
 
-        <div class="education-card">
+        <div class="education-card reveal-up">
 
             <h3>📚 Higher Diploma in Business Management</h3>
 
@@ -374,11 +420,11 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
 
 <section id="experience">
 
-    <h2 class="section-title">Experience</h2>
+    <h2 class="section-title reveal-up">Experience</h2>
 
     <div class="experience-container">
 
-        <div class="experience-card">
+        <div class="experience-card reveal-up">
 
             <h3>🎯 Currently Seeking Internship</h3>
 
@@ -390,7 +436,7 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
 
         </div>
 
-        <div class="experience-card">
+        <div class="experience-card reveal-up">
 
             <h3>📖 Continuous Learning</h3>
 
@@ -404,13 +450,14 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
     </div>
 
 </section>
-<section id="current-work">
 
-    <h2 class="section-title">Currently Working On</h2>
+<section id="current-work" class="reveal-up">
+
+    <h2 class="section-title reveal-up">Currently Working On</h2>
 
     <div class="work-container">
 
-        <div class="work-card">
+        <div class="work-card reveal-up">
 
             <h3>📝 Flask To-Do Management System</h3>
 
@@ -431,7 +478,7 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
 
         </div>
 
-        <div class="work-card">
+        <div class="work-card reveal-up">
 
             <h3>📚 Currently Learning</h3>
 
@@ -449,13 +496,13 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
 
 </section>
 
-<section id="contact">
+<section id="contact" class="reveal-up">
 
-    <h2 class="section-title">Contact Me</h2>
+    <h2 class="section-title reveal-up">Contact Me</h2>
 
     <div class="contact-container">
 
-        <div class="contact-card">
+        <div class="contact-card reveal-up">
 
             <h3>📧 Email</h3>
             <a href="mailto:janithac682@gmail.com">
@@ -464,7 +511,7 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
 
         </div>
 
-        <div class="contact-card">
+        <div class="contact-card reveal-up">
 
             <h3>📱 Phone</h3>
            <a href="tel:+94766249953">
@@ -473,7 +520,7 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
 
         </div>
 
-       <div class="contact-card">
+       <div class="contact-card reveal-up">
 
     <h3><i class="fa-brands fa-github"></i> GitHub</h3>
 
@@ -483,7 +530,7 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
 
 </div>
 
-        <div class="contact-card">
+        <div class="contact-card reveal-up">
 
             <h3>💼 LinkedIn</h3>
             <a href="https://www.linkedin.com/in/janitha-chathuranga-dissanayake-945b77312"
@@ -492,7 +539,7 @@ target="_blank">
 </a>
         </div>
 
-        <div class="contact-card">
+        <div class="contact-card reveal-up">
 
             <h3>📍 Location</h3>
             <p>Colombo, Sri Lanka</p>
@@ -502,7 +549,9 @@ target="_blank">
     </div>
 
 </section>
-
+<button id="backToTop">
+    ↑
+</button>
 <footer>
 
     <h3>Let's Connect!</h3>
@@ -541,9 +590,21 @@ target="_blank">
 
 </footer>
 
-    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+<button id="backToTop" aria-label="Back to top">
+    <i class="fa-solid fa-arrow-up"></i>
+</button>
+
+<!-- Typed.js -->
+<script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+
+<!-- Three.js -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r121/three.min.js"></script>
+
+<!-- Vanta.NET -->
+<script src="https://cdn.jsdelivr.net/npm/vanta@latest/dist/vanta.net.min.js"></script>
+
+<!-- Your JavaScript -->
 <script src="script.js"></script>
 
 </body>
-
 </html>
